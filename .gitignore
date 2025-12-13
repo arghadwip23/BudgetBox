@@ -1,0 +1,68 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Build output
+dist/
+build/
+out/
+.next/
+.next-static/
+.next-cache/
+.vercel/
+
+# Frontend specific
+frontend/.next/
+frontend/.turbo/
+frontend/.vercel/
+frontend/.cache/
+
+# Backend specific
+backend/dist/
+backend/build/
+
+# TypeScript (if added later)
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env
+frontend/.env.*
+backend/.env
+backend/.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and test
+coverage/
+.nyc_output/
+jest.cache/
+jest-results/
